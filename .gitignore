@@ -1,0 +1,36 @@
+.venv/
+private-data/
+**/__pycache__/
+*.env
+*-images.json
+evidence/
+
+# Local infrastructure state
+.snapshot/
+.snapshots/
+
+# Sensitive configuration and credentials
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python generated files
+*.pyc
+.pytest_cache/
+.coverage
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# AWS credential files
+credentials
+**/credentials
