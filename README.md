@@ -83,4 +83,3 @@ To deploy in your own AWS account, follow the [deployment guide](infrastructure/
 
 Originally developed as a collaborative NPower AWS capstone and extended into an independent technical portfolio with security automation and regression testing.
 
-Contributor attribution and code and dataset licensing review remain pending.
