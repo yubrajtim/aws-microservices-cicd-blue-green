@@ -243,5 +243,6 @@ acceptance before deployment.
 The AWS demo was deployed successfully and later decommissioned.
 The [deployment evidence](evidence/README.md) documents the pipeline release,
 ECR images, ECS services, DynamoDB tables, and routing configuration.
-Individual security-gate logs, DynamoDB integration traces, and before/after
-cutover records are not included in the public evidence set.
+The [sanitized verification record](evidence/blue-green-verification-sanitized.json)
+documents a successful task revision and target-group cutover for all three services.
+Individual security-gate logs and DynamoDB integration traces are not included.

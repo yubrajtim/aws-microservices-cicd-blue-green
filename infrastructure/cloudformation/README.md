@@ -167,8 +167,9 @@ The demonstration environment was later decommissioned.
 | AWS infrastructure deployment | Successful stack states documented |
 | AWS CodeBuild | Successful build documented; individual gate logs not included |
 | DynamoDB and application | Active tables and working quiz documented |
-| ECS blue/green configuration | Six target groups and routing documented; cutover record not included |
+| ECS blue/green configuration | Six target groups and routing documented; [verified cutover](../../docs/evidence/blue-green-verification-sanitized.json) for all three services |
 | Infrastructure decommissioning | Completed (owner-reported) |
 
 The public evidence documents a successful release. Separate security-gate
-logs, before/after traffic cutover, and rollback verification are not included.
+logs and rollback verification are not included. Before/after target-group
+cutover is documented in the sanitized baseline and verification JSON.

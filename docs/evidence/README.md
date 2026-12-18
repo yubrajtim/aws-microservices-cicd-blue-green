@@ -33,8 +33,23 @@ Sanitized screenshots from the AWS microservices CI/CD deployment on December 17
 | [Correct answer](15-application-correct-answer.png) | Correct-answer feedback and a 100% session score. |
 | [Incorrect answer](16-application-incorrect-answer.png) | Incorrect-answer feedback and a 0% session score. |
 
+## Blue/green cutover verification
+
+- [Pre-release production baseline](production-baseline-sanitized.json)
+- [Post-release verification](blue-green-verification-sanitized.json)
+
+| Service | Task revision | Production target group | Deployment status |
+|---|---|---|---|
+| Questions | 3 to 4 | A to B | SUCCESSFUL |
+| Scoring | 3 to 4 | A to B | SUCCESSFUL |
+| Frontend | 3 to 4 | A to B | SUCCESSFUL |
+
+The baseline matches the previous state in the verification file for every service. Each service changed task definition, production target group, and deployment identifier. The repository's lifecycle verifier checks these conditions before writing its result.
+
+Account, application stack, stack prefix, and resource identifiers are redacted or replaced with consistent aliases. A and B identify distinct target groups, not AWS-assigned colors. The original JSON schema, region, task revision numbers, status values, and resource relationships are preserved. These sanitized files are for documentation only, not for running the verifier.
+
 ## Evidence scope
 
-These screenshots document a successful deployment and the observed routing configuration. They do not by themselves establish a before/after target-group cutover, zero downtime, rollback behavior, or a vulnerability scan result. Separate verification logs or screenshots can supplement those claims.
+The screenshots document a successful deployment and the observed routing configuration; the sanitized JSON records the verified before/after target-group cutover. Neither evidence set independently establishes zero downtime, rollback behavior, or individual vulnerability scan results.
 
 Sensitive values were permanently removed with opaque redaction or cropping. Resource names, Git commit identifiers, deployment statuses, and timings remain visible for traceability.

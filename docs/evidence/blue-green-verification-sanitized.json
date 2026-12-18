@@ -1,0 +1,48 @@
+{
+  "scope": {
+    "account": "REDACTED",
+    "region": "us-east-1",
+    "prefix": "REDACTED"
+  },
+  "stack": "REDACTED_APPLICATION_STACK",
+  "services": {
+    "Questions": {
+      "task": "questions-task:4",
+      "target": "questions-target-B",
+      "deployment": "questions-deployment-2",
+      "status": "SUCCESSFUL"
+    },
+    "Scoring": {
+      "task": "scoring-task:4",
+      "target": "scoring-target-B",
+      "deployment": "scoring-deployment-2",
+      "status": "SUCCESSFUL"
+    },
+    "Frontend": {
+      "task": "frontend-task:4",
+      "target": "frontend-target-B",
+      "deployment": "frontend-deployment-2",
+      "status": "SUCCESSFUL"
+    }
+  },
+  "previous": {
+    "Questions": {
+      "task": "questions-task:3",
+      "target": "questions-target-A",
+      "deployment": "questions-deployment-1",
+      "status": "SUCCESSFUL"
+    },
+    "Scoring": {
+      "task": "scoring-task:3",
+      "target": "scoring-target-A",
+      "deployment": "scoring-deployment-1",
+      "status": "SUCCESSFUL"
+    },
+    "Frontend": {
+      "task": "frontend-task:3",
+      "target": "frontend-target-A",
+      "deployment": "frontend-deployment-1",
+      "status": "SUCCESSFUL"
+    }
+  }
+}

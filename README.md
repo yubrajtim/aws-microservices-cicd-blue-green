@@ -38,12 +38,13 @@ An automated AWS CI/CD pipeline for a containerized quiz application, built with
 | Successful CodeBuild execution in 2m 14s | [Build history](docs/evidence/04-codebuild-build-history.png) |
 | Three running ECS services | [ECS services](docs/evidence/08-ecs-three-running-fargate-services.png) |
 | Six target groups with 100/0 traffic weights per service | [ALB routing](docs/evidence/10-alb-listener-rules-and-traffic-weights.png) |
+| Verified blue/green cutover on all three services (revision 3 to 4) | [Verification JSON](docs/evidence/blue-green-verification-sanitized.json) |
 | Three successful CloudFormation stacks | [Infrastructure](docs/evidence/11-cloudformation-three-stacks.png) |
 | Working quiz and scoring | [Application](docs/evidence/14-application-v1.png) |
 
 [View all 16 sanitized deployment screenshots](docs/evidence/README.md).
 
-The evidence documents a successful release and observed routing configuration; it does not independently establish zero downtime, rollback, or a before/after cutover.
+The sanitized baseline and verification JSON document task revision changes and target-group cutover for all three services. Zero downtime and rollback were not independently measured.
 
 ## Security
 
