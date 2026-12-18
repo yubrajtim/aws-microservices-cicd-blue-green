@@ -32,6 +32,10 @@ and regression testing.
 
 ## Application Architecture
 
+![AWS microservices DevSecOps architecture](docs/Capstone-Architecture_V3.png)
+
+[Editable Draw.io diagram](docs/Capstone-Architecture_V3.drawio) · [Deployment evidence](docs/evidence/README.md)
+
 | Component | Technology | Responsibility |
 |---|---|---|
 | Frontend | HTML, CSS, JavaScript, NGINX | Quiz interface |
@@ -217,7 +221,9 @@ residual risks and production hardening recommendations.
     +-- scoring-api/
     +-- data/
     +-- docs/
-    |   +-- Capstone-Architecture_V2.drawio
+    |   +-- Capstone-Architecture_V3.drawio
+    |   +-- Capstone-Architecture_V3.png
+    |   +-- evidence/
     |   +-- demo-checklist.md
     |   +-- security-assessment.md
     |
@@ -364,7 +370,9 @@ The project is not certified as production-ready.
 
 ## Documentation
 
-- [Architecture Diagram](docs/Capstone-Architecture_V2.drawio)
+- [Architecture Diagram (PNG)](docs/Capstone-Architecture_V3.png)
+- [Editable Architecture Diagram (Draw.io)](docs/Capstone-Architecture_V3.drawio)
+- [AWS Deployment Evidence](docs/evidence/README.md)
 - [AWS Deployment Guide](infrastructure/cloudformation/README.md)
 - [Demo Checklist](docs/demo-checklist.md)
 - [Security Assessment](docs/security-assessment.md)
@@ -385,6 +393,12 @@ are pending final review before public distribution.
 
 Local security hardening and regression validation are complete.
 
-Fresh AWS infrastructure deployment, end-to-end pipeline
-execution, blue/green deployment verification, and public
-release review remain pending.
+AWS infrastructure was deployed and the end-to-end pipeline successfully
+released application v1, including manual approval and three ECS services.
+The [deployment evidence](docs/evidence/README.md) records the successful
+release, running services, and blue/green target-group configuration.
+
+The AWS demonstration environment was subsequently decommissioned to avoid
+ongoing infrastructure charges. It can be recreated with the CloudFormation
+templates and deployment scripts. Contributor attribution and licensing
+review remain pending.
