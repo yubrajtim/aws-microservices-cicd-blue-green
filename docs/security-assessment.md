@@ -126,8 +126,10 @@ production hardening and explicit risk acceptance.
 12. Request manual release approval.
 13. Execute ECS blue/green deployment.
 
-The workflow is configured locally. Full execution
-in AWS CodeBuild remains pending integration testing.
+A successful AWS pipeline release was documented on December 17, 2026.
+See the [deployment evidence](evidence/README.md). The screenshots show
+successful CodeBuild and deployment stages, but do not independently
+document individual security-gate log output.
 
 ## Security Automation Components
 
@@ -238,7 +240,8 @@ Infrastructure findings remain report-only, including
 two CRITICAL findings. Residual risks require explicit
 acceptance before deployment.
 
-Fresh AWS deployment, live DynamoDB integration,
-actual CodeBuild security gate execution, ECR publishing,
-and blue/green deployment verification remain pending
-for this hardened portfolio version.
+The AWS demo was deployed successfully and later decommissioned.
+The [deployment evidence](evidence/README.md) documents the pipeline release,
+ECR images, ECS services, DynamoDB tables, and routing configuration.
+Individual security-gate logs, DynamoDB integration traces, and before/after
+cutover records are not included in the public evidence set.

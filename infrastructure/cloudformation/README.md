@@ -151,6 +151,9 @@ Check the target account before confirming. If teardown fails partway through, u
 
 ## Validation status
 
+See the [December 17, 2026 deployment evidence](../../docs/evidence/README.md).
+The demonstration environment was later decommissioned.
+
 | Validation | Status |
 |---|---|
 | Application contract tests | Passed |
@@ -161,12 +164,11 @@ Check the target account before confirming. If teardown fails partway through, u
 | Repository secret blocking | Locally tested |
 | Build and publishing orchestration | Mock-tested |
 | Buildspec configuration | Locally validated |
-| Fresh AWS infrastructure deployment | Pending |
-| Actual CodeBuild security gate execution | Pending |
-| Live DynamoDB integration | Pending |
-| Hardened blue/green deployment | Pending |
-| Infrastructure decommission verification | Pending |
+| AWS infrastructure deployment | Successful stack states documented |
+| AWS CodeBuild | Successful build documented; individual gate logs not included |
+| DynamoDB and application | Active tables and working quiz documented |
+| ECS blue/green configuration | Six target groups and routing documented; cutover record not included |
+| Infrastructure decommissioning | Completed (owner-reported) |
 
-The hardened portfolio version requires end-to-end AWS
-integration testing before its deployment workflow can
-be considered fully verified.
+The public evidence documents a successful release. Separate security-gate
+logs, before/after traffic cutover, and rollback verification are not included.
